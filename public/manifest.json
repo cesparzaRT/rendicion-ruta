@@ -1,0 +1,16 @@
+{
+  "short_name": "Rendición RT",
+  "name": "Rendición de Ruta · Rocktruck",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#f97316",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
